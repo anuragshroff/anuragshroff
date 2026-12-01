@@ -1,280 +1,53 @@
-<div align="center">
+<h1 align="center">Hey <img src="https://raw.githubusercontent.com/SP-XD/SP-XD/refs/heads/main/images/Developer.gif" height="30px" width="30px"> I'm anurag shroff</h1>
 
-<img src="assets/banner.svg" alt="Anurag Shroff — Full-Stack Engineer · AI Builder · Freelance Developer · India" width="100%">
+<img src="https://i.pinimg.com/originals/42/b4/22/42b4229a9ec3145edaa895b2415dd720.gif" alt="Banner" width="100%" />
 
-<br/>
+## 📌 About Me
+- 💡 <em><em>✏️ A sentence about you and what you do.</em></em>
 
-[![Visits](https://visitcount.itsvg.in/api?id=anuragshroff&icon=6&color=12)](https://visitcount.itsvg.in)
-&nbsp;
-[![Email](https://img.shields.io/badge/EMAIL-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:devanuragshroff@gmail.com)
-&nbsp;
-[![LinkedIn](https://img.shields.io/badge/LINKEDIN-0077B5?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/anurag-shroff-8b571b2ab/)
-&nbsp;
-[![X](https://img.shields.io/badge/X%20%2F%20TWITTER-000000?style=for-the-badge&logo=x&logoColor=white)](https://x.com/AnuragShro39763)
+## 📊 GitHub Stats & Trophies
+<p align="center">
+  <!-- <a href="https://www.gitskins.com/github-profile-readme-generator?utm_source=github_readme&amp;utm_medium=readme&amp;utm_campaign=header_image&amp;utm_content=anuragshroff"><img src="https://www.gitskins.com/api/section/stats?username=anuragshroff&theme=github-dark&mode=dark" alt="anuragshroff's GitHub Stats" width="49%" /></a> -->
+  <img src="https://streak-stats.demolab.com/?user=anuragshroff&theme=nightowl&hide_border=true&cache_seconds=86400" alt="anuragshroff's GitHub Streak"  />
+</p>
 
-</div>
+<!-- <p align="center">
+  <img src="https://www.gitskins.com/api/section/stack?username=anuragshroff&theme=github-dark&mode=dark" alt="Top Languages" />
+</p> -->
+<p align="center">
+  <img src="https://www.gitskins.com/api/section/stats?username=anuragshroff&theme=github-dark&mode=dark" alt="anurag shroff's GitHub Trophies" />
+</p>
+<p align="center">
+  <img height="280em" src="https://www.gitskins.com/api/section/heatmap?username=anuragshroff&theme=github-dark&mode=dark" alt="anuragshroff's Activity Graph" />
+</p>
 
-<img src="assets/divider.svg" alt="" width="100%">
+## 🛠️ Languages & Tools
 
-## `🎮 PLAYER CARD`
+> ## Programming Languages
+<p align="center">  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/python/python-original.svg" alt="Python" width="48" height="48" style="margin: 4px;" /> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/java/java-original.svg" alt="Java" width="48" height="48" style="margin: 4px;" /> </p>
 
-```
-╔══════════════════════════════════════════════════════════════════╗
-║  PLAYER   :  Anurag Shroff                                       ║
-║  CLASS    :  Full-Stack Architect  ✦  AI Builder                 ║
-║  REGION   :  India 🇮🇳                                           ║
-║  MODE     :  Freelance · Hardcore                                 ║
-╠══════════════════════════════════════════════════════════════════╣
-║  HP  ████████████████████  100 / 100   [ NEVER GIVES UP ]        ║
-║  XP  ███████████████░░░░░   5,420 / 7,000  → LVL 9 SOON         ║
-╠══════════════════════════════════════════════════════════════════╣
-║  ⚡  PASSIVE  :  Ships before others finish planning              ║
-║  🔥  SPECIAL  :  Turns ideas into deployed products               ║
-║  🧠  TRAIT    :  Obsessed with architecture & automation          ║
-╚══════════════════════════════════════════════════════════════════╝
-```
+> ## Frontend
+<p align="center"><img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/react/react-original.svg" alt="React" width="48" height="48" style="margin: 4px;" /> <img src="https://cdn.worldvectorlogo.com/logos/nextjs-2.svg" alt="Next.js" width="48" height="48" style="margin: 4px;" /> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/html5/html5-original.svg" alt="HTML5" width="48" height="48" style="margin: 4px;" /> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/css3/css3-original.svg" alt="CSS3" width="48" height="48" style="margin: 4px;" /> <img src="https://www.vectorlogo.zone/logos/tailwindcss/tailwindcss-icon.svg" alt="Tailwind CSS" width="48" height="48" style="margin: 4px;" /> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/bootstrap/bootstrap-plain.svg" alt="Bootstrap" width="48" height="48" style="margin: 4px;" /></p>
 
-<img src="assets/divider.svg" alt="" width="100%">
+> ## Backend
+<p align="center"><img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/nodejs/nodejs-original.svg" alt="Node.js" width="48" height="48" style="margin: 4px;" /> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/express/express-original.svg" alt="Express.js" width="48" height="48" style="margin: 4px;" /></p>
 
-<img src="assets/pixel-game.svg" alt="Pixel art side-scroller game scene — Anurag's character running, collecting coins, with HUD showing LVL 8, HP full, XP bar, and active quest: SHIP DEPLOYIQ" width="100%">
+> ## Database
+<p align="center"><img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/mysql/mysql-original.svg" alt="MySQL" width="48" height="48" style="margin: 4px;" /> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/postgresql/postgresql-original.svg" alt="PostgreSQL" width="48" height="48" style="margin: 4px;" /> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/mongodb/mongodb-original.svg" alt="MongoDB" width="48" height="48" style="margin: 4px;" /> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/redis/redis-original.svg" alt="Redis" width="48" height="48" style="margin: 4px;" /> <img src="https://www.vectorlogo.zone/logos/sqlite/sqlite-icon.svg" alt="SQLite" width="48" height="48" style="margin: 4px;" /></p>
 
-<img src="assets/divider.svg" alt="" width="100%">
+> ## DevOps & Cloud
+<p align="center"><img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/docker/docker-original.svg" alt="Docker" width="48" height="48" style="margin: 4px;" /> <img src="https://www.vectorlogo.zone/logos/kubernetes/kubernetes-icon.svg" alt="Kubernetes" width="48" height="48" style="margin: 4px;" /> <img src="https://www.vectorlogo.zone/logos/amazon_aws/amazon_aws-icon.svg" alt="AWS" width="48" height="48" style="margin: 4px;" /> <img src="https://www.vectorlogo.zone/logos/google_cloud/google_cloud-icon.svg" alt="Google Cloud" width="48" height="48" style="margin: 4px;" /> <img src="https://www.vectorlogo.zone/logos/microsoft_azure/microsoft_azure-icon.svg" alt="Azure" width="48" height="48" style="margin: 4px;" /> <img src="https://www.vectorlogo.zone/logos/jenkins/jenkins-icon.svg" alt="Jenkins" width="48" height="48" style="margin: 4px;" /></p>
 
-## `⚔️ SKILL TREE`
+> ## Tools
+<p align="center"><img src="https://www.vectorlogo.zone/logos/git-scm/git-scm-icon.svg" alt="Git" width="48" height="48" style="margin: 4px;" /> <img src="https://www.vectorlogo.zone/logos/visualstudio_code/visualstudio_code-icon.svg" alt="VS Code" width="48" height="48" style="margin: 4px;" /> </p>
 
-```
-  FRONTEND          LVL 9  ████████████████████  ██░  95%
-  BACKEND           LVL 9  ███████████████████░  ░░░  92%
-  DATABASE          LVL 8  ████████████████░░░░  ░░░  82%
-  DEVOPS            LVL 8  ███████████████░░░░░  ░░░  78%
-  AI INTEGRATION    LVL 7  █████████████░░░░░░░  ░░░  68%
-  SYSTEM DESIGN     LVL 9  ████████████████████  ██░  96%
-  SPEED SHIPPING    LVL MAX ████████████████████  ███  🔥
-```
-
-<img src="assets/divider.svg" alt="" width="100%">
-
-## `🗺️ ACTIVE QUESTS`
-
-<table>
-<tr>
-<td width="50%">
-
-```
-[ QUEST ]  ☁️ DeployIQ
-[ TYPE  ]  Main Quest  🟡
-[ DESC  ]  Railway-style PaaS for
-           deploying & managing apps
-[ XP    ]  +2500 on completion
-[ PROG  ]  ████████░░  80%
-```
-
-</td>
-<td width="50%">
-
-```
-[ QUEST ]  💬 ChatFlow
-[ TYPE  ]  Main Quest  🟡
-[ DESC  ]  WhatsApp CRM SaaS
-           Next.js · Drizzle · Stripe
-[ XP    ]  +2000 on completion
-[ PROG  ]  ██████░░░░  60%
-```
-
-</td>
-</tr>
-<tr>
-<td>
-
-```
-[ QUEST ]  🖥️ CorePanel
-[ TYPE  ]  Side Quest  🔵
-[ DESC  ]  Self-hosted control panel
-           cPanel/hPanel alternative
-[ XP    ]  +1500 on completion
-[ PROG  ]  █████░░░░░  50%
-```
-
-</td>
-<td>
-
-```
-[ QUEST ]  🔥 AI Dev Tools Suite
-[ TYPE  ]  Side Quest  🔵
-[ DESC  ]  Automating dev workflows
-           with AI-powered tooling
-[ XP    ]  +1800 on completion
-[ PROG  ]  ███░░░░░░░  35%
-```
-
-</td>
-</tr>
-<tr>
-<td>
-
-```
-[ QUEST ]  🗣️ VocoNet
-[ TYPE  ]  Side Quest  🔵
-[ DESC  ]  Real-time voice translation
-           WebSockets + AI pipeline
-[ XP    ]  +1200 on completion
-[ PROG  ]  ███████░░░  70%
-```
-
-</td>
-<td>
-
-```
-[ QUEST ]  🤖 AI Portfolio Generator
-[ TYPE  ]  Side Quest  🔵
-[ DESC  ]  Dev profiling + scoring
-           Auto-generated portfolios
-[ XP    ]  +1000 on completion
-[ PROG  ]  ████░░░░░░  40%
-```
-
-</td>
-</tr>
-</table>
-
-<img src="assets/divider.svg" alt="" width="100%">
-
-## `🏆 ACHIEVEMENTS UNLOCKED`
+## 🔗 Connect with Me
+<p align="center"><a href="https://www.linkedin.com/in/your-handle" target="_blank"><img src="https://raw.githubusercontent.com/gauravghongde/social-icons/9d939e1c5b7ea4a24ac39c3e4631970c0aa1b920/SVG/Color/LinkedIN.svg" alt="LinkedIN" width="40" height="40" style="margin: 0 8px;"/></a> <a href="https://mail.google.com/mail/?view=cm&amp;fs=1&amp;to=jyotirmaybiswas.workspace@gmail.com&amp;su=Connecting%20with%20anurag%20shroff" target="_blank"><img src="https://raw.githubusercontent.com/gauravghongde/social-icons/9d939e1c5b7ea4a24ac39c3e4631970c0aa1b920/SVG/Color/Gmail.svg" alt="Gmail" width="40" height="40" style="margin: 0 8px;"/></a></p>
 
 <div align="center">
-
-| Badge | Achievement | Rarity |
-|:---:|:---|:---:|
-| 🏅 | **`SHIPPED_IN_PROD`** — Deployed 6+ live products used by real users | `RARE` |
-| 🥇 | **`FULL_STACK_MASTER`** — Proficient across the entire web stack | `EPIC` |
-| 🤖 | **`AI_WHISPERER`** — Integrated AI into production workflows | `RARE` |
-| ⚡ | **`ZERO_TO_DEPLOY`** — Took projects from 0 to live solo | `EPIC` |
-| 🌐 | **`MULTI_DOMAIN`** — Shipped in SaaS, CRM, maps, e-comm & more | `LEGENDARY` |
-| 🔧 | **`DEVOPS_SELF_TAUGHT`** — Manages VPS, Nginx, Cloudflare, PM2 solo | `RARE` |
-| 🌏 | **`GLOBAL_CLIENTS`** — Worked with clients across Nepal & India | `UNCOMMON` |
-
+  <!---->
 </div>
 
-<img src="assets/divider.svg" alt="" width="100%">
+<p align="center"><sub>anurag shroff</sub></p>
 
-## `📦 COMPLETED DUNGEONS`
-
-<img src="assets/live-projects.svg" alt="Live projects: Mitho Map, ShoplyCircle, ID Card Software, shivayarudraksha.com, computerworld.com.np, Lead and CRM Software" width="100%">
-
-<br/>
-
-<table>
-<tr>
-<td width="50%">
-
-### 🪪 ID Card Studio
-```
-DUNGEON  : Print Engine Boss Fight
-CLEARED  : ██████████  100%  ✅
-LOOT     : CR80 → A4 auto-layout
-           Real admin system shipped
-RATING   : ★★★★★
-```
-
-</td>
-<td width="50%">
-
-### 🗣️ VocoNet v1
-```
-DUNGEON  : Real-time Translation Arc
-CLEARED  : ██████████  100%  ✅
-LOOT     : WebSocket + AI pipeline
-           Live cross-language comms
-RATING   : ★★★★☆
-```
-
-</td>
-</tr>
-<tr>
-<td>
-
-### 📊 Log Monitor System
-```
-DUNGEON  : Observability Raid
-CLEARED  : ██████████  100%  ✅
-LOOT     : Centralized multi-project
-           monitoring dashboard
-RATING   : ★★★★☆
-```
-
-</td>
-<td>
-
-### � ShoplyCircle
-```
-DUNGEON  : E-Commerce Full Build
-CLEARED  : ██████████  100%  ✅
-LOOT     : Full commerce platform
-           Live & serving users
-RATING   : ★★★★★
-```
-
-</td>
-</tr>
-</table>
-
-<img src="assets/divider.svg" alt="" width="100%">
-
-## `⚙️ EQUIPPED GEAR`
-
-<img src="assets/stack.svg" alt="Tech Stack: React, Next.js, TypeScript, Tailwind, React Native · Laravel, Node.js, PHP, REST APIs, WebSockets · PostgreSQL, MySQL, Supabase, MongoDB · AWS, DigitalOcean, Cloudflare, Nginx, PM2, Linux/VPS · OpenAI APIs, Prompt Engineering, AI Workflows" width="100%">
-
-<img src="assets/divider.svg" alt="" width="100%">
-
-## `📊 STATS DASHBOARD`
-
-<div align="center">
-
-![GitHub Stats](https://github-readme-stats.vercel.app/api?username=anuragshroff&theme=react&hide_border=true&bg_color=14122b&title_color=ff5d8f&text_color=f2efff&icon_color=3ddc97)
-
-![Streak](https://nirzak-streak-stats.vercel.app/?user=anuragshroff&theme=react&hide_border=true&background=14122b&ring=ff5d8f&fire=ffd23f&currStreakLabel=3ddc97)
-
-![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=anuragshroff&theme=react&hide_border=true&bg_color=14122b&title_color=ff5d8f&text_color=f2efff&layout=compact)
-
-</div>
-
-<img src="assets/divider.svg" alt="" width="100%">
-
-## `📡 PARTY INVITE OPEN`
-
-```
-╔══════════════════════════════════════════════════════════╗
-║  ⚔️  LOOKING FOR GROUP                                   ║
-╠══════════════════════════════════════════════════════════╣
-║                                                           ║
-║  [ ROLE NEEDED ]  Serious builder with a real problem     ║
-║                                                           ║
-║  ✅  Collabs · Freelance · Product Co-building            ║
-║  ✅  Full-stack builds from 0 → deployed in prod          ║
-║  ✅  AI integration · Dev tooling · SaaS architecture     ║
-║                                                           ║
-║  📩  devanuragshroff@gmail.com                           ║
-║  🔗  linkedin.com/in/anurag-shroff-8b571b2ab             ║
-║  🐦  x.com/AnuragShro39763                              ║
-║                                                           ║
-║  [ WARNING ]  Only serious quests. No tutorials.          ║
-╚══════════════════════════════════════════════════════════╝
-```
-
-<img src="assets/divider.svg" alt="" width="100%">
-
-<div align="center">
-
-```
-██████╗ ██╗   ██╗██╗██╗     ██████╗     ███████╗ █████╗ ███████╗████████╗
-██╔══██╗██║   ██║██║██║     ██╔══██╗    ██╔════╝██╔══██╗██╔════╝╚══██╔══╝
-██████╔╝██║   ██║██║██║     ██║  ██║    █████╗  ███████║███████╗   ██║   
-██╔══██╗██║   ██║██║██║     ██║  ██║    ██╔══╝  ██╔══██║╚════██║   ██║   
-██████╔╝╚██████╔╝██║███████╗██████╔╝    ██║     ██║  ██║███████║   ██║   
-╚═════╝  ╚═════╝ ╚═╝╚══════╝╚═════╝     ╚═╝     ╚═╝  ╚═╝╚══════╝   ╚═╝  
-
-          ⚡  BUILD FAST  ·  SHIP SMART  ·  SCALE HARD  ⚡
-              [ CURRENT STATUS :  GRINDING  🎮 ]
-```
-
-</div>
+<p align="center"><sub>anurag shroff · <a href="https://www.gitskins.com/readme-generator?template=community-data-science-5h56">Data Science</a> template by <a href="https://www.gitskins.com/creators/Jyotirmay-ai">@Jyotirmay-ai</a> · generated with <a href="https://www.gitskins.com/github-profile-readme-generator?utm_source=github_readme&amp;utm_medium=readme&amp;utm_campaign=footer&amp;utm_content=anuragshroff">GitSkins</a></sub></p>
